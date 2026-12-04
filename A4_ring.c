@@ -1,3 +1,6 @@
+/* 4. Accept inner and outer radius of a ring and print the perimeter 
+and area of the ring (Hint: area = pi*(R*R-r*r); perimeter = 2*pi*(R+r); ) */
+
 
 #include <stdio.h>
 
